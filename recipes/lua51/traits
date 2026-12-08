@@ -1,0 +1,13 @@
+# Package traits — lua51
+# Lua 5.1 interpreter; bytecode-dispatch VM, aliasing-unfriendly,
+# floating-point semantics matter.  Single-threaded runtime.
+workload_profileable=yes
+loop_heavy=yes
+threads_self_managed=no
+alias_clean=no
+alignment_clean=yes
+strict_fp=yes
+mp_candidate=no
+large_locality_sensitive=yes
+vis_beneficial=no
+expected_outputs=binary,headers,library,man
